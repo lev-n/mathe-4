@@ -16,7 +16,7 @@
     "deploy": "node scripts/check-operator.mjs && npm run test && npm run build && firebase deploy --only hosting"
   },
   "dependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.0",
+    "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.1",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
     "@fontsource/andika": "^5.3.0",
     "react": "^19.3.1",
